@@ -1,0 +1,8 @@
+# One channel ID or channel URL per line.
+# Lines starting with # are ignored.
+
+# Jeff Nippard
+https://www.youtube.com/channel/UCv0s-41bSrMCdvS0r_4ukBw
+
+# Renaissance Periodization
+https://www.youtube.com/channel/UCfQgsPinqz41KSNz9QFq0Q

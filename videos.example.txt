@@ -1,0 +1,8 @@
+# One video ID or full URL per line.
+# Lines starting with # are ignored.
+
+# Jeff Nippard (example: swap in videos you want)
+https://www.youtube.com/watch?v=example_video_id_1
+
+# Renaissance Periodization
+https://www.youtube.com/watch?v=example_video_id_2
