@@ -10,6 +10,11 @@ evidence-based discourse and "bro-science."
 
 ---
 
+## Demo Link
+https://imgur.com/khuK7n9
+
+---
+
 ## 1. The task
 
 **Community:** Educational fitness YouTube comment sections (Jeff Nippard, etc.) and fitness
