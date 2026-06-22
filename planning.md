@@ -261,10 +261,7 @@ The `label` column equals my reviewed answer.
 **Target distribution:** ~65 per label; hard floor ≥40 per label; no single label
 above 70% of the dataset.
 
-### Difficult cases (fill in during annotation)
-
-Document at least 3 real examples that gave genuine pause. For each: the post text,
-which labels it could belong to, the decision rule applied, and the final label.
+### Difficult cases
 
 **Difficult case#1**
   - **Text:**
@@ -342,7 +339,7 @@ unsupported_claim
 
 
 
-### Label distribution (fill in after labeling)
+### Label distribution
 
 | label | count | % |
 |---|---:|---:|
