@@ -149,13 +149,15 @@ The fine-tuned model **underperforms the baseline** — see the investigation in
 
 ### Confusion matrix — Fine-tuned model (test set)
 
-Rows = true label, columns = predicted label. (Image: [`confusion_matrix.png`](confusion_matrix.png).)
+Rows = true label, columns = predicted label.
 
 | True ↓ / Pred → | unsupported_claim | evidence_based | anecdote |
 |---|---:|---:|---:|
 | **unsupported_claim** | **8** | 1 | 1 |
 | **evidence_based** | 2 | **5** | 0 |
 | **anecdote** | 2 | 0 | **13** |
+
+![Fine-Tuned Model — Confusion Matrix (Test Set)](confusion_matrix.png)
 
 The diagonal (8, 5, 13 = 26 correct) confirms the model predicts all three classes — it did not
 collapse to the majority class. Every off-diagonal error touches `unsupported_claim`.
